@@ -1,0 +1,12 @@
+flask
+pandas
+requests
+pywebview
+plyer
+keyboard
+pystray
+Pillow
+deep_translator
+SpeechRecognition
+PyAudio
+sqlite3
